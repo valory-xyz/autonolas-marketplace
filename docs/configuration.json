@@ -16,7 +16,7 @@
       {
         "name": "MechMarketplace",
         "artifact": "abis/0.8.30/MechMarketplace.json",
-        "address": "0x6B149a00E40cC6C148992C6AADd232d958C35Fa3"
+        "address": "0x43D9DeBe4a539334462d1e96068918B8B19650d3"
       },
       {
         "name": "MechMarketplaceProxy",
@@ -25,13 +25,13 @@
       },
       {
         "name": "MechFactoryFixedPriceNative",
-        "artifact": "abis/0.8.28/MechFactoryFixedPriceNative.json",
-        "address": "0x3515a36AF270070635Fa3E957e006aaF6078e658"
+        "artifact": "abis/0.8.30/MechFactoryFixedPriceNative.json",
+        "address": "0xf5648BB207ce909D76C219c709433d3Ac05E8B86"
       },
       {
         "name": "MechFactoryFixedPriceTokenUSDC",
         "artifact": "abis/0.8.30/MechFactoryFixedPriceTokenUSDC.json",
-        "address": "0xF95BfBBA428dfb454Cd59C9c2d309bd6452d12A8",
+        "address": "0x1F7f307Ecd0ea3778dE3Eb961dEc5A0f814AFCcf",
         "token": "usdc"
       },
       {
@@ -76,7 +76,7 @@
       {
         "name": "MechMarketplace",
         "artifact": "abis/0.8.30/MechMarketplace.json",
-        "address": "0xE035dcD99F7A8cE0b1d72C3141f100C5B0E9e3bd"
+        "address": "0x2880DF3934358d3B644928fe92D3ecd0dF87808C"
       },
       {
         "name": "MechMarketplaceProxy",
@@ -85,8 +85,8 @@
       },
       {
         "name": "MechFactoryFixedPriceNative",
-        "artifact": "abis/0.8.28/MechFactoryFixedPriceNative.json",
-        "address": "0x8b299c20F87e3fcBfF0e1B86dC0acC06AB6993EF"
+        "artifact": "abis/0.8.30/MechFactoryFixedPriceNative.json",
+        "address": "0x5270c0797a9D0c59163cF570129E5808BE7927FA"
       },
       {
         "name": "MechFactoryFixedPriceToken",
@@ -138,7 +138,7 @@
       {
         "name": "MechMarketplace",
         "artifact": "abis/0.8.30/MechMarketplace.json",
-        "address": "0x155547857680A6D51bebC5603397488988DEb1c8"
+        "address": "0xE8712Eb720345A6eC07eC85016e367104c1524BB"
       },
       {
         "name": "MechMarketplaceProxy",
@@ -147,13 +147,13 @@
       },
       {
         "name": "MechFactoryFixedPriceNative",
-        "artifact": "abis/0.8.28/MechFactoryFixedPriceNative.json",
-        "address": "0x2E008211f34b25A7d7c102403c6C2C3B665a1abe"
+        "artifact": "abis/0.8.30/MechFactoryFixedPriceNative.json",
+        "address": "0xf8a8C985f46Ab6204e6A40845e73a6119f0458ED"
       },
       {
         "name": "MechFactoryFixedPriceTokenUSDC",
         "artifact": "abis/0.8.30/MechFactoryFixedPriceTokenUSDC.json",
-        "address": "0x5B70A66fe68c4c86FFd724B58cc56049c70e9D3D",
+        "address": "0x17D8B863F6c4601d67A87FDa04D53849c5F9Ce00",
         "token": "usdc"
       },
       {
@@ -168,8 +168,8 @@
         "address": "0x847bBE8b474e0820215f818858e23F5f5591855A"
       },
       {
-        "name": "mechFactoryNvmSubscriptionTokenUSDC",
-        "artifact": "abis/0.8.28/mechFactoryNvmSubscriptionTokenUSDC.json",
+        "name": "MechFactoryNvmSubscriptionTokenUSDC",
+        "artifact": "abis/0.8.28/MechFactoryNvmSubscriptionTokenUSDC.json",
         "address": "0x7beD01f8482fF686F025628e7780ca6C1f0559fc",
         "token": "usdc"
       },
@@ -197,7 +197,7 @@
       },
       {
         "name": "BalanceTrackerNvmSubscriptionToken",
-        "artifact": "abis/0.8.28/balanceTrackerNvmSubscriptionToken.json",
+        "artifact": "abis/0.8.28/BalanceTrackerNvmSubscriptionToken.json",
         "address": "0xaaFBeef195BDAb1Bb6f3Dc9cEbA875Cd72499230",
         "token": "usdc"
       },
@@ -224,8 +224,8 @@
       },
       {
         "name": "MechMarketplace",
-        "artifact": "abis/0.8.28/MechMarketplace.json",
-        "address": "0xE85791B18F5df42163092Acc5C9da1c479AFEa9d"
+        "artifact": "abis/0.8.30/MechMarketplace.json",
+        "address": "0x67722c823010CEb4BED5325fE109196C0f67D053"
       },
       {
         "name": "MechMarketplaceProxy",
@@ -234,13 +234,13 @@
       },
       {
         "name": "MechFactoryFixedPriceNative",
-        "artifact": "abis/0.8.28/MechFactoryFixedPriceNative.json",
-        "address": "0x87f89F94033305791B6269AE2F9cF4e09983E56e"
+        "artifact": "abis/0.8.30/MechFactoryFixedPriceNative.json",
+        "address": "0x40dABcF2DEEc7241749B320cbC5ca69544a90d68"
       },
       {
         "name": "MechFactoryFixedPriceTokenUSDC",
         "artifact": "abis/0.8.30/MechFactoryFixedPriceTokenUSDC.json",
-        "address": "0x85899f9d8C058A5BBBaF344ea0f0b63c0CcBe851",
+        "address": "0x749cdf4bF2e55269b3d1bC4b4408e34689c96B67",
         "token": "usdc"
       },
       {
@@ -301,8 +301,8 @@
       },
       {
         "name": "MechMarketplace",
-        "artifact": "abis/0.8.28/MechMarketplace.json",
-        "address": "0x8Bc0a5c5B1612A16983B01ecd7ae130E728390CB"
+        "artifact": "abis/0.8.30/MechMarketplace.json",
+        "address": "0x7beD01f8482fF686F025628e7780ca6C1f0559fc"
       },
       {
         "name": "MechMarketplaceProxy",
@@ -311,13 +311,13 @@
       },
       {
         "name": "MechFactoryFixedPriceNative",
-        "artifact": "abis/0.8.28/MechFactoryFixedPriceNative.json",
-        "address": "0xf76953444C35F1FcE2F6CA1b167173357d3F5C17"
+        "artifact": "abis/0.8.30/MechFactoryFixedPriceNative.json",
+        "address": "0xaaFBeef195BDAb1Bb6f3Dc9cEbA875Cd72499230"
       },
       {
         "name": "MechFactoryFixedPriceTokenUSDC",
         "artifact": "abis/0.8.30/MechFactoryFixedPriceTokenUSDC.json",
-        "address": "0x93111f6C267068A5d7356114D61d0f09bFD53a54",
+        "address": "0xf78b3C22A204Da5d9a0B080C5D3d695AF4918886",
         "token": "usdc"
       },
       {
@@ -379,7 +379,7 @@
       {
         "name": "MechMarketplace",
         "artifact": "abis/0.8.30/MechMarketplace.json",
-        "address": "0x46C0D07F55d4F9B5Eed2Fc9680B5953e5fd7b461"
+        "address": "0xc096362fa6f4A4B1a9ea68b1043416f3381ce300"
       },
       {
         "name": "MechMarketplaceProxy",
@@ -388,13 +388,13 @@
       },
       {
         "name": "MechFactoryFixedPriceNative",
-        "artifact": "abis/0.8.28/MechFactoryFixedPriceNative.json",
-        "address": "0x4Cd816ce806FF1003ee459158A093F02AbF042a8"
+        "artifact": "abis/0.8.30/MechFactoryFixedPriceNative.json",
+        "address": "0xa0DA53447C0f6C4987964d8463da7e6628B30f82"
       },
       {
         "name": "MechFactoryFixedPriceTokenUSDC",
         "artifact": "abis/0.8.30/MechFactoryFixedPriceTokenUSDC.json",
-        "address": "0x694e62BDF7Ff510A4EE66662cf4866A961a31653",
+        "address": "0x1521918961bDBC9Ed4C67a7103D5999e4130E6CB",
         "token": "usdc"
       },
       {
@@ -439,7 +439,7 @@
       {
         "name": "MechMarketplace",
         "artifact": "abis/0.8.30/MechMarketplace.json",
-        "address": "0x1a0bFCC27051BCcDDc444578f56A4F5920e0E083"
+        "address": "0x5C50ebc17d002A4484585C8fbf62f51953493c0B"
       },
       {
         "name": "MechMarketplaceProxy",
@@ -448,13 +448,13 @@
       },
       {
         "name": "MechFactoryFixedPriceNative",
-        "artifact": "abis/0.8.28/MechFactoryFixedPriceNative.json",
-        "address": "0xDd1252c5a75be568B5E6e50bA542680b38dbd68f"
+        "artifact": "abis/0.8.30/MechFactoryFixedPriceNative.json",
+        "address": "0x0a9a74274b1C30845aF98683Ca7F843795f6DFA6"
       },
       {
         "name": "MechFactoryFixedPriceTokenUSDC",
         "artifact": "abis/0.8.30/MechFactoryFixedPriceTokenUSDC.json",
-        "address": "0xE3e5Df46060370af5Fd37B2aA11e7dac3cCB4bd0",
+        "address": "0x16184FcF1940dFb8aA5Eba7E1effefAd49c733F5",
         "token": "usdc"
       },
       {
@@ -498,8 +498,8 @@
       },
       {
         "name": "MechMarketplace",
-        "artifact": "abis/deployed/RobinhoodMechMarketplace.json",
-        "address": "0x526E064cB694E8f5B7DB299158e17F33055B3943"
+        "artifact": "abis/0.8.30/MechMarketplace.json",
+        "address": "0xA5C7FbCCFf28441b7d250412b0Fb87AA1c8b14AD"
       },
       {
         "name": "MechMarketplaceProxy",
@@ -508,13 +508,13 @@
       },
       {
         "name": "MechFactoryFixedPriceNative",
-        "artifact": "abis/deployed/RobinhoodMechFactoryFixedPriceNative.json",
-        "address": "0x04b0007b2aFb398015B76e5f22993a1fddF83644"
+        "artifact": "abis/0.8.30/MechFactoryFixedPriceNative.json",
+        "address": "0xC14E191A64a7FB0e5790a8a0B9a58683dFFce04d"
       },
       {
         "name": "MechFactoryFixedPriceTokenUSDC",
-        "artifact": "abis/deployed/RobinhoodMechFactoryFixedPriceTokenUSDC.json",
-        "address": "0x7Fd1F4b764fA41d19fe3f63C85d12bf64d2bbf68",
+        "artifact": "abis/0.8.30/MechFactoryFixedPriceTokenUSDC.json",
+        "address": "0x24F792D51b398928459Dfbb4181bDb4D5d2CD472",
         "token": "usdc"
       },
       {
