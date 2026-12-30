@@ -453,7 +453,7 @@ The mech already has cryptographic identity that the marketplace contract itself
    - **Gnosis**: PearlBeta6, PearlBetaMechMarketplace, PearlBetaMechMarketplace1-8
    - **Base**: AgentsFun1-3
    - **Polygon**: PolygonBeta1-3
-4. Olas DAO governance proposal to add the new staking programs to the rewards distribution (`Voting` contract at `0x95418b46d5566D3d1ea62C12Aea91227E566c5c1`)
+4. Olas DAO governance proposal to add the new staking programs to the rewards distribution (`Voting` contract at `0xe8748e2CE2a4621425499bd26Aa8EF95Cf0C0730`)
 5. Governance vote passes
 6. Update `olas-operate-app/frontend/config/activityCheckers.ts` and per-chain `stakingPrograms/*.ts` to expose new programs in Pearl
 7. Run old and new programs in parallel for 4-8 weeks during user migration so currently-staked users aren't disrupted mid-epoch
